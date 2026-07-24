@@ -1,0 +1,6 @@
+console.log("sergiy atha al syauqi;")
+console.log("9 desember 2010;")
+console.log("smpn 16 malang;")
+console.log("alasan saya memilih jurusan rpl karena saya ingin belajar coding;")
+console.log("mau kerja enqkkkkkk;")
+console.log("mauu ketemu pemain sepak bola;")
